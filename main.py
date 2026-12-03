@@ -56,7 +56,7 @@ def fetch_sales() -> None:
 			actual_profit = math.floor(updated_sales_profit * 0.7)
 			sales_count_diff = updated_sales_count - initial_sales_count
 			formatted_profit = "{:,}".format(actual_profit)
-			message = "Units: %d (%s%d) -> $%s\nApp: %s" % (updated_sales_count, sales_count_diff, formatted_profit, app_id)
+			message = "Units: %d (%d) -> $%s\nApp: %s" % (updated_sales_count, sales_count_diff, formatted_profit, app_id)
 			post_message(message)
 	
 	set_current_sales(current_sales)
